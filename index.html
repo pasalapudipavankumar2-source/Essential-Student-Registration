@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Student Registration System</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <main class="container">
+    <header class="hero">
+      <p class="eyebrow">ESSENTIAL TECHNICAL SKILLS PROJECT</p>
+      <h1>Student Registration System</h1>
+      <p>Register students and manage the student directory.</p>
+    </header>
+
+    <section class="panel">
+      <h2>Register a Student</h2>
+      <form id="studentForm">
+        <div class="form-grid">
+          <label>Roll Number<input id="rollNumber" name="rollNumber" required maxlength="30" placeholder="e.g. 101"></label>
+          <label>Student Name<input id="name" name="name" required maxlength="80" placeholder="Full name"></label>
+          <label>Course<input id="course" name="course" required maxlength="80" placeholder="e.g. BCA"></label>
+          <label>Email Address<input id="email" name="email" type="email" required maxlength="120" placeholder="student@example.com"></label>
+        </div>
+        <button type="submit">Register Student</button>
+        <p id="message" class="message" role="status" aria-live="polite"></p>
+      </form>
+    </section>
+
+    <section class="panel">
+      <div class="list-heading">
+        <div><h2>Registered Students</h2><p class="muted">Student records stored in MongoDB.</p></div>
+        <input id="search" class="search" type="search" placeholder="Search name or roll number" aria-label="Search students">
+      </div>
+      <div class="table-wrap">
+        <table>
+          <thead><tr><th>Roll No.</th><th>Name</th><th>Course</th><th>Email</th><th>Action</th></tr></thead>
+          <tbody id="studentList"><tr><td colspan="5" class="empty">Loading students…</td></tr></tbody>
+        </table>
+      </div>
+    </section>
+    <footer>Built with HTML5, CSS3, JavaScript, Node.js, Express and MongoDB.</footer>
+  </main>
+</body>
+</html>
